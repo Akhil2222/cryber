@@ -1,0 +1,80 @@
+{
+  "way/309487969": {
+    "force": 40.95573074904316,
+    "city": "Les Laurentides",
+    "province": "Quebec",
+    "location": "MontTremblant",
+    "coords": {
+      "type": "Point",
+      "coordinates": [
+        -74.5031648,
+        46.32836
+      ]
+    }
+  },
+  "way/309488247": {
+    "force": 40.95573074904316,
+    "city": "Les Laurentides",
+    "province": "Quebec",
+    "location": "MontTremblant",
+    "coords": {
+      "type": "Point",
+      "coordinates": [
+        -74.5144617,
+        46.3180611
+      ]
+    }
+  },
+  "way/407470002": {
+    "force": 6.851441044702018,
+    "city": "Ottawa",
+    "province": "Ontario",
+    "location": "Kichi Sibi",
+    "coords": {
+      "type": "Point",
+      "coordinates": [
+        -75.7245892,
+        45.4115111
+      ]
+    }
+  },
+  "way/465992951": {
+    "force": 40.95573074904316,
+    "city": "Les Laurentides",
+    "province": "Quebec",
+    "location": "MontTremblant",
+    "coords": {
+      "type": "Point",
+      "coordinates": [
+        -74.5094955,
+        46.3233305
+      ]
+    }
+  },
+  "way/526261466": {
+    "force": 40.95573074904316,
+    "city": "Ottawa",
+    "province": "Ontario",
+    "location": "Mer Bleue",
+    "coords": {
+      "type": "Point",
+      "coordinates": [
+        -75.5591826,
+        45.4020589
+      ]
+    }
+  },
+  "way/735024969": {
+    "force": 40.95573074904316,
+    "city": "Les Laurentides",
+    "province": "Quebec",
+    "location": "MontTremblant",
+    "coords": {
+      "type": "Point",
+      "coordinates": [
+        -74.5141014,
+        46.3186983
+      ]
+    }
+  }
+}

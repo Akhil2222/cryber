@@ -1,0 +1,17 @@
+{
+  "name": "cryber",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@turf/boolean-point-in-polygon": "^7.3.4",
+    "@turf/helpers": "^7.3.4",
+    "date-fns": "^4.1.0",
+    "local-reverse-geocoder": "^0.16.7",
+    "promisify": "^0.0.3"
+  }
+}

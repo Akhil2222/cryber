@@ -1,0 +1,5156 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-02-22T20:57:31Z",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/80898438",
+        "bicycle:conditional": "no @ (dec-mar)",
+        "centreline": "yes",
+        "foot": "yes",
+        "highway": "path",
+        "incline": "0%",
+        "lit": "no",
+        "network": "Britannia Winter Trail",
+        "oneway": "no",
+        "piste:difficulty": "novice",
+        "piste:grooming": "classic",
+        "piste:name": "New Orchard East",
+        "piste:type": "nordic",
+        "smoothness": "bad",
+        "surface": "asphalt",
+        "width": "2",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7783742,
+          45.3780166
+        ]
+      },
+      "id": "way/80898438"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/128944662",
+        "highway": "service",
+        "incline": "-10%",
+        "lanes": "2",
+        "name": "Chemin de l'Observatoire",
+        "piste:grooming": "yes",
+        "piste:type": "hike",
+        "source": "Geobase_Import_2009",
+        "surface": "asphalt",
+        "tracktype": "grade1",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1514499,
+          45.4560416
+        ]
+      },
+      "id": "way/128944662"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/151174864",
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "path",
+        "incline": "down",
+        "mtb:scale": "2",
+        "mtb:scale:uphill": "2",
+        "name": "Trail #40",
+        "piste:difficulty": "intermediate",
+        "piste:grooming": "classic;skating",
+        "piste:name": "40",
+        "piste:ref": "40",
+        "piste:type": "nordic",
+        "ref": "40",
+        "sac_scale": "hiking",
+        "ski": "yes",
+        "snowmobile": "no",
+        "surface": "ground",
+        "trail_visibility": "good",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.92377,
+          45.5271477
+        ]
+      },
+      "id": "way/151174864"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/182521499",
+        "bicycle": "no",
+        "foot": "yes",
+        "highway": "path",
+        "incline": "down",
+        "name": "Lac Louise",
+        "name:fr": "Lac Louise",
+        "piste:type": "nordic",
+        "ref": "4",
+        "surface": "unpaved",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.213364,
+          51.4149165
+        ]
+      },
+      "id": "way/182521499"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/220248235",
+        "highway": "path",
+        "incline": "10%",
+        "mtb:scale:imba": "1",
+        "mtb:scale:uphill": "2",
+        "name": "Lien d'accès",
+        "piste:grooming": "classic",
+        "piste:name": "Rose",
+        "piste:ref": "7",
+        "piste:type": "fatbike",
+        "surface": "gravel",
+        "width": "2",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0447224,
+          45.4919019
+        ]
+      },
+      "id": "way/220248235"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/237881588",
+        "foot": "yes",
+        "highway": "path",
+        "incline": "up",
+        "name": "Slalok Mountain Up Track",
+        "piste:grooming": "backcountry",
+        "piste:type": "skitour",
+        "sac_scale": "alpine_hiking",
+        "surface": "ground",
+        "trail_visibility": "bad",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.472242,
+          50.3402229
+        ]
+      },
+      "id": "way/237881588"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/237881593",
+        "foot": "yes",
+        "highway": "path",
+        "incline": "up",
+        "name": "Joffre Lakes Trail",
+        "piste:type": "skitour",
+        "sac_scale": "hiking",
+        "surface": "compacted",
+        "trail_visibility": "excellent",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.499977,
+          50.3665451
+        ]
+      },
+      "id": "way/237881593"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/237881626",
+        "foot": "yes",
+        "highway": "path",
+        "incline": "up",
+        "name": "Joffre Lakes Trail",
+        "piste:type": "skitour",
+        "sac_scale": "mountain_hiking",
+        "surface": "unpaved",
+        "trail_visibility": "good",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4794413,
+          50.3504999
+        ]
+      },
+      "id": "way/237881626"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/239611889",
+        "foot": "yes",
+        "highway": "path",
+        "incline": "yes",
+        "name": "White Queen",
+        "note": "Popular Slack-country route at Whitewater Ski resort",
+        "piste:type": "skitour",
+        "sac_scale": "alpine_hiking",
+        "ski": "yes",
+        "surface": "ground",
+        "trail_visibility": "intermediate",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.1454928,
+          49.4525466
+        ]
+      },
+      "id": "way/239611889"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/239612553",
+        "foot": "yes",
+        "highway": "path",
+        "incline": "yes",
+        "name": "5 Mile Basin",
+        "piste:type": "skitour",
+        "ref": "Popular Slack-country route at Whitewater ski resort",
+        "sac_scale": "alpine_hiking",
+        "surface": "ground",
+        "trail_visibility": "intermediate",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.1260085,
+          49.4450672
+        ]
+      },
+      "id": "way/239612553"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/256626568",
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "track",
+        "horse": "no",
+        "incline": "down",
+        "motor_vehicle": "no",
+        "network": "Canmore Nordic",
+        "note": "Before making modifications please contact the CNCPP Day Lodge @ 403 678 2400",
+        "piste:difficulty": "advanced",
+        "piste:grooming": "classic;skating",
+        "piste:type": "nordic",
+        "ref": "RT",
+        "ski": "yes",
+        "surface": "compacted",
+        "website": "https://www.albertaparks.ca/parks/kananaskis/canmore-nordic-centre-pp/trail-report/trail-report-cnc/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.4237859,
+          51.1188554
+        ]
+      },
+      "id": "way/256626568"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/287959964",
+        "bicycle": "no",
+        "highway": "track",
+        "horse": "no",
+        "incline": "up",
+        "piste:type": "skitour",
+        "sac_scale": "hiking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.0650066,
+          49.6125214
+        ]
+      },
+      "id": "way/287959964"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/309487969",
+        "access": "yes",
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway",
+        "horse": "yes",
+        "incline": "10%",
+        "motor_vehicle": "no",
+        "mtb:scale": "0",
+        "mtb:scale:imba": "0",
+        "mtb:scale:uphill": "0",
+        "name": "La Renardière",
+        "network": "MontTremblant",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic",
+        "piste:name": "Voie Commune",
+        "piste:type": "nordic",
+        "sac_scale": "hiking",
+        "source": "gps measurement",
+        "surface": "unpaved",
+        "trail_visibility": "excellent",
+        "width": "3",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.5031648,
+          46.32836
+        ]
+      },
+      "id": "way/309487969"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/309488247",
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway",
+        "horse": "yes",
+        "incline": "10%",
+        "motor_vehicle": "no",
+        "mtb:scale": "0",
+        "mtb:scale:imba": "0",
+        "mtb:scale:uphill": "0",
+        "name": "La Piste du Loup",
+        "network": "MontTremblant",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic",
+        "piste:name": "La Piste du Loup",
+        "piste:type": "nordic",
+        "sac_scale": "hiking",
+        "source": "gsp measurement",
+        "surface": "fine_gravel",
+        "trail_visibility": "excellent",
+        "width": "3",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.5144617,
+          46.3180611
+        ]
+      },
+      "id": "way/309488247"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/309488650",
+        "access": "yes",
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway",
+        "horse": "yes",
+        "incline": "up",
+        "motor_vehicle": "yes",
+        "mtb:scale": "0",
+        "mtb:scale:imba": "0",
+        "mtb:scale:uphill": "0",
+        "name": "La Piste du Loup",
+        "network": "MontTremblant",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic",
+        "piste:name": "La Piste du Loup",
+        "piste:type": "nordic",
+        "sac_scale": "hiking",
+        "surface": "fine_gravel",
+        "trail_visibility": "excellent",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.5215948,
+          46.312439
+        ]
+      },
+      "id": "way/309488650"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/363300529",
+        "bicycle": "yes",
+        "highway": "track",
+        "incline": "8%",
+        "motor_vehicle": "no",
+        "mtb:scale:imba": "0",
+        "mtb:scale:uphill": "0",
+        "name": "Chemin de l'Érablière",
+        "piste:difficulty": "novice",
+        "piste:grooming": "classic",
+        "piste:name": "Jaune",
+        "piste:type": "fatbike",
+        "smoothness": "bad",
+        "surface": "gravel",
+        "tracktype": "grade2",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0374475,
+          45.4925717
+        ]
+      },
+      "id": "way/363300529"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/364781190",
+        "foot": "yes",
+        "highway": "path",
+        "incline": "up",
+        "name": "Joffre Lakes Trail",
+        "piste:type": "skitour",
+        "sac_scale": "hiking",
+        "surface": "ground",
+        "trail_visibility": "excellent",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.493711,
+          50.360864
+        ]
+      },
+      "id": "way/364781190"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/364781194",
+        "bridge": "yes",
+        "foot": "yes",
+        "highway": "path",
+        "incline": "up",
+        "layer": "1",
+        "name": "Joffre Lakes Trail",
+        "piste:type": "skitour",
+        "sac_scale": "hiking",
+        "surface": "unpaved",
+        "trail_visibility": "good",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.488049,
+          50.3559814
+        ]
+      },
+      "id": "way/364781194"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/364781196",
+        "bridge": "yes",
+        "foot": "yes",
+        "highway": "path",
+        "incline": "up",
+        "layer": "1",
+        "name": "Joffre Lakes Trail",
+        "piste:type": "skitour",
+        "sac_scale": "hiking",
+        "surface": "compacted",
+        "trail_visibility": "excellent",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4998377,
+          50.3657428
+        ]
+      },
+      "id": "way/364781196"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/364781200",
+        "foot": "yes",
+        "highway": "path",
+        "incline": "up",
+        "name": "Joffre Lakes Trail",
+        "piste:type": "skitour",
+        "sac_scale": "hiking",
+        "surface": "unpaved",
+        "trail_visibility": "good",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4855531,
+          50.3543145
+        ]
+      },
+      "id": "way/364781200"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/380171605",
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "path",
+        "incline": "down",
+        "mtb:scale:uphill": "2",
+        "name": "Trail 40",
+        "piste:difficulty": "intermediate",
+        "piste:grooming": "classic",
+        "piste:name": "40",
+        "piste:ref": "40",
+        "piste:type": "nordic",
+        "sac_scale": "hiking",
+        "ski": "yes",
+        "snowmobile": "no",
+        "surface": "ground",
+        "trail_visibility": "good",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.9026979,
+          45.5334409
+        ]
+      },
+      "id": "way/380171605"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/407470001",
+        "bicycle": "designated",
+        "bicycle:conditional": "no @ (dec-mar)",
+        "centreline": "yes",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "mtb:scale": "0",
+        "name": "Trillium Pathway",
+        "name:fr": "Sentier polyvalent Trillium",
+        "network": "Kichi Sibi",
+        "operator": "City of Ottawa",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "LRT Access Loop",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "smoothness": "excellent",
+        "surface": "asphalt",
+        "trail_visibility": "excellent",
+        "width": "3",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7238757,
+          45.4105664
+        ]
+      },
+      "id": "way/407470001"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/407470002",
+        "bicycle": "designated",
+        "bicycle:conditional": "no @ (dec-mar)",
+        "centreline": "yes",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "-5%",
+        "lit": "no",
+        "name": "Trillium Pathway",
+        "name:fr": "Sentier polyvalent Trillium",
+        "network": "Kichi Sibi",
+        "operator": "City of Ottawa",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "LRT Access Loop",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "smoothness": "excellent",
+        "surface": "asphalt",
+        "trail_visibility": "excellent",
+        "width": "3",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7245892,
+          45.4115111
+        ]
+      },
+      "id": "way/407470002"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/454923061",
+        "bicycle": "yes",
+        "foot": "designated",
+        "highway": "track",
+        "horse": "permissive",
+        "incline": "down",
+        "motor_vehicle": "private",
+        "mtb:scale": "2",
+        "mtb:scale:uphill": "0",
+        "name": "Chemin du Canton Archambault",
+        "piste:grooming": "backcountry",
+        "piste:type": "nordic",
+        "smoothness": "horrible",
+        "surface": "dirt",
+        "tracktype": "grade3",
+        "width": "3",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.4635646,
+          46.2618322
+        ]
+      },
+      "id": "way/454923061"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/465991058",
+        "bicycle": "yes",
+        "foot": "designated",
+        "highway": "track",
+        "horse": "permissive",
+        "incline": "up",
+        "motor_vehicle": "private",
+        "mtb:scale": "1",
+        "mtb:scale:uphill": "0",
+        "name": "Le Boule",
+        "network": "MontTremblant",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic",
+        "piste:name": "Voie Commune A",
+        "piste:type": "nordic",
+        "ref": "15",
+        "smoothness": "horrible",
+        "surface": "dirt",
+        "tracktype": "grade4",
+        "width": "3",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.5022822,
+          46.320915
+        ]
+      },
+      "id": "way/465991058"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/465991059",
+        "bicycle": "yes",
+        "foot": "designated",
+        "highway": "track",
+        "horse": "permissive",
+        "incline": "up",
+        "motor_vehicle": "private",
+        "mtb:scale": "1",
+        "mtb:scale:uphill": "0",
+        "name": "Le Boule",
+        "network": "MontTremblant",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic",
+        "piste:name": "Le Boulé",
+        "piste:type": "nordic",
+        "ref": "15",
+        "smoothness": "horrible",
+        "surface": "dirt",
+        "tracktype": "grade4",
+        "width": "3",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.4933563,
+          46.3104333
+        ]
+      },
+      "id": "way/465991059"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/465991067",
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway",
+        "horse": "yes",
+        "incline": "0%",
+        "mtb:scale": "0",
+        "mtb:scale:imba": "0",
+        "mtb:scale:uphill": "0",
+        "name": "La Renardière",
+        "network": "MontTremblant",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic",
+        "piste:name": "La Renardière",
+        "piste:type": "nordic",
+        "sac_scale": "hiking",
+        "source": "gps measures",
+        "surface": "unpaved",
+        "trail_visibility": "excellent",
+        "width": "3",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.5093658,
+          46.3304828
+        ]
+      },
+      "id": "way/465991067"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/465991226",
+        "bicycle": "yes",
+        "foot": "designated",
+        "highway": "track",
+        "horse": "permissive",
+        "incline": "up",
+        "motor_vehicle": "private",
+        "mtb:scale": "1",
+        "mtb:scale:uphill": "0",
+        "name": "Le Boule",
+        "piste:difficulty": "easy",
+        "piste:grooming": "backcountry",
+        "piste:type": "nordic",
+        "ref": "15",
+        "smoothness": "horrible",
+        "surface": "dirt",
+        "tracktype": "grade4",
+        "width": "3",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.4719258,
+          46.2902835
+        ]
+      },
+      "id": "way/465991226"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/465992941",
+        "bicycle": "yes",
+        "foot": "designated",
+        "highway": "track",
+        "horse": "permissive",
+        "incline": "up",
+        "motor_vehicle": "private",
+        "mtb:scale": "1",
+        "mtb:scale:uphill": "0",
+        "name": "Le Boule",
+        "network": "MontTremblant",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic",
+        "piste:name": "Le Boulé",
+        "piste:type": "nordic",
+        "ref": "15",
+        "smoothness": "horrible",
+        "surface": "dirt",
+        "tracktype": "grade4",
+        "width": "3",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.4994085,
+          46.3166801
+        ]
+      },
+      "id": "way/465992941"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/465992942",
+        "bicycle": "yes",
+        "foot": "designated",
+        "highway": "track",
+        "horse": "permissive",
+        "incline": "up",
+        "motor_vehicle": "private",
+        "mtb:scale": "1",
+        "mtb:scale:uphill": "0",
+        "name": "Le Boule",
+        "network": "MontTremblant",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic",
+        "piste:name": "Le Boulé",
+        "piste:type": "nordic",
+        "ref": "15",
+        "smoothness": "horrible",
+        "surface": "dirt",
+        "tracktype": "grade4",
+        "width": "3",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.5006413,
+          46.3180156
+        ]
+      },
+      "id": "way/465992942"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/465992951",
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway",
+        "horse": "yes",
+        "incline": "10%",
+        "motor_vehicle": "no",
+        "mtb:scale": "0",
+        "mtb:scale:imba": "0",
+        "mtb:scale:uphill": "0",
+        "name": "La Renardière",
+        "network": "MontTremblant",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic",
+        "piste:name": "La Renardière",
+        "piste:type": "nordic",
+        "sac_scale": "hiking",
+        "source": "gps measurement",
+        "surface": "fine_gravel",
+        "trail_visibility": "excellent",
+        "width": "3",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.5094955,
+          46.3233305
+        ]
+      },
+      "id": "way/465992951"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/481750670",
+        "foot": "yes",
+        "highway": "path",
+        "incline": "yes",
+        "piste:type": "skitour",
+        "sac_scale": "alpine_hiking",
+        "ski": "yes",
+        "surface": "ground",
+        "trail_visibility": "intermediate",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.1333805,
+          49.4454149
+        ]
+      },
+      "id": "way/481750670"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/486454215",
+        "bicycle": "designated",
+        "bicycle:conditional": "no @ (dec-mar)",
+        "centreline": "yes",
+        "fatbike": "yes",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "name": "Ottawa River Pathway",
+        "network": "Kichi Sibi",
+        "operator": "NCC",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "Kichi Sibi West",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "smoothness": "good",
+        "source": "Bing;survey",
+        "surface": "asphalt",
+        "width": "3",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7579119,
+          45.4023468
+        ]
+      },
+      "id": "way/486454215"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/496548741",
+        "flood_prone": "yes",
+        "highway": "path",
+        "incline": "0%",
+        "lit": "no",
+        "mtb:scale": "6",
+        "name": "Trail 42",
+        "network": "Pine Grove",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:type": "nordic",
+        "smoothness": "bad",
+        "surface": "ground",
+        "trail_visibility": "good",
+        "width": "1",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.6229355,
+          45.3339645
+        ]
+      },
+      "id": "way/496548741"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/510781660",
+        "highway": "path",
+        "horse": "no",
+        "incline": "up",
+        "lit": "no",
+        "name": "Mer Bleu Bog Trail",
+        "network": "Mer Bleue",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:type": "nordic",
+        "surface": "fine_gravel",
+        "width": "2",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.510673,
+          45.3933199
+        ]
+      },
+      "id": "way/510781660"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/514899624",
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "-10%",
+        "motor_vehicle": "no",
+        "name": "Piste de la Vallée",
+        "piste:difficulty": "easy",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "smoothness": "intermediate",
+        "surface": "gravel",
+        "tracktype": "grade1",
+        "width": "4",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1915836,
+          45.4769271
+        ]
+      },
+      "id": "way/514899624"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/526261457",
+        "bicycle": "no",
+        "highway": "path",
+        "horse": "no",
+        "incline": "up",
+        "network": "Mer Bleue",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:type": "nordic",
+        "sac_scale": "mountain_hiking",
+        "surface": "ground",
+        "trail_visibility": "bad",
+        "width": "3",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5111352,
+          45.3943212
+        ]
+      },
+      "id": "way/526261457"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/526261466",
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "path",
+        "incline": "10%",
+        "name": "50",
+        "network": "Mer Bleue",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:type": "nordic",
+        "ski": "yes",
+        "source": "CanVec 6.0 - NRCan",
+        "surface": "ground",
+        "width": "2",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5591826,
+          45.4020589
+        ]
+      },
+      "id": "way/526261466"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/543406582",
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "path",
+        "incline": "down",
+        "mtb:scale": "2",
+        "mtb:scale:uphill": "2",
+        "name": "Trail #40",
+        "piste:difficulty": "intermediate",
+        "piste:grooming": "classic;skating",
+        "piste:name": "40",
+        "piste:ref": "40",
+        "piste:type": "nordic",
+        "ref": "40",
+        "sac_scale": "hiking",
+        "ski": "yes",
+        "snowmobile": "no",
+        "surface": "ground",
+        "trail_visibility": "good",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.9209286,
+          45.5278729
+        ]
+      },
+      "id": "way/543406582"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/543406583",
+        "bicycle": "designated",
+        "bridge": "yes",
+        "foot": "designated",
+        "highway": "path",
+        "incline": "down",
+        "layer": "1",
+        "mtb:scale:uphill": "2",
+        "name": "Trail 40",
+        "piste:difficulty": "intermediate",
+        "piste:grooming": "classic;skating",
+        "piste:name": "40",
+        "piste:ref": "40",
+        "piste:type": "nordic",
+        "sac_scale": "hiking",
+        "ski": "yes",
+        "snowmobile": "no",
+        "surface": "ground",
+        "trail_visibility": "good",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.9228025,
+          45.527513
+        ]
+      },
+      "id": "way/543406583"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/558671898",
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "up,_down,_10%",
+        "name": "Great Northern Trail",
+        "network": "Nelson Nordic Apex Trails",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "Cottonwood",
+        "piste:type": "nordic",
+        "railway": "abandoned",
+        "source": "Bing",
+        "surface": "gravel",
+        "trail_visibility": "excellent",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.2236562,
+          49.4147528
+        ]
+      },
+      "id": "way/558671898"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/558673208",
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "up,_down,_10%",
+        "name": "Great Northern Trail",
+        "network": "Nelson Nordic Busk Trails",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "Busk",
+        "piste:type": "nordic",
+        "railway": "abandoned",
+        "source": "Bing",
+        "surface": "gravel",
+        "trail_visibility": "excellent",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.2072539,
+          49.3951278
+        ]
+      },
+      "id": "way/558673208"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/558679374",
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "up,_down,_10%",
+        "name": "Great Northern Trail",
+        "network": "Nelson Nordic Busk Trails",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "Euphrates",
+        "piste:type": "nordic",
+        "railway": "abandoned",
+        "source": "Bing",
+        "surface": "gravel",
+        "trail_visibility": "excellent",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.2133994,
+          49.3908873
+        ]
+      },
+      "id": "way/558679374"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/558824581",
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "up,_down,_10%",
+        "name": "Great Northern Trail",
+        "network": "Nelson Nordic Apex Trails",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "Apex Rail Trail",
+        "piste:type": "nordic",
+        "railway": "abandoned",
+        "source": "Bing",
+        "surface": "gravel",
+        "trail_visibility": "excellent",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.2127369,
+          49.4069589
+        ]
+      },
+      "id": "way/558824581"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/583485035",
+        "bicycle": "designated",
+        "centreline": "yes",
+        "fatbike": "yes",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "yes",
+        "name": "Ottawa River Pathway",
+        "network": "Kichi Sibi",
+        "operator": "NCC",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "Kichi Sibi West",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "smoothness": "good",
+        "source": "Bing;survey",
+        "surface": "asphalt",
+        "tunnel": "yes",
+        "width": "4",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7548558,
+          45.4045727
+        ]
+      },
+      "id": "way/583485035"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/583485036",
+        "bicycle": "designated",
+        "bicycle:conditional": "no @ (dec-mar)",
+        "centreline": "yes",
+        "fatbike": "yes",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "name": "Ottawa River Pathway",
+        "network": "Kichi Sibi",
+        "operator": "NCC",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "Kichi Sibi West",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "smoothness": "good",
+        "source": "Bing;survey",
+        "surface": "asphalt",
+        "width": "3",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7552174,
+          45.4044872
+        ]
+      },
+      "id": "way/583485036"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/585178197",
+        "abandoned:railway": "rail",
+        "bicycle": "designated",
+        "centreline": "yes",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "name": "Ottawa River Pathway",
+        "network": "Britannia Winter Trail",
+        "operator": "NCC",
+        "piste:difficulty": "novice",
+        "piste:grooming": "classic",
+        "piste:name": "Lincoln Heights",
+        "piste:type": "nordic",
+        "railway": "abandoned",
+        "segregated": "no",
+        "smoothness": "good",
+        "surface": "asphalt",
+        "width": "3",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.794533,
+          45.367168
+        ]
+      },
+      "id": "way/585178197"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/596810285",
+        "foot": "yes",
+        "highway": "cycleway",
+        "incline": "steep",
+        "lcn": "yes",
+        "name": "D7 / Richelieu",
+        "network": "SecteurVille",
+        "oneway": "no",
+        "piste:difficulty": "intermediate",
+        "piste:grooming": "classic",
+        "piste:name": "Richelieu",
+        "piste:type": "nordic",
+        "smoothness": "excellent",
+        "source": "Bing",
+        "surface": "asphalt",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.5833612,
+          46.1272328
+        ]
+      },
+      "id": "way/596810285"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/626038179",
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "path",
+        "incline": "up",
+        "motor_vehicle": "no",
+        "mtb:scale": "3",
+        "name": "Sentier/Trail #36",
+        "piste:difficulty": "advanced",
+        "piste:grooming": "classic;skating",
+        "piste:name": "36",
+        "piste:ref": "36",
+        "piste:type": "nordic",
+        "ref": "36",
+        "trail_visibility": "good",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.8598439,
+          45.5235036
+        ]
+      },
+      "id": "way/626038179"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/636971732",
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "path",
+        "incline": "down",
+        "mtb:scale:uphill": "2",
+        "name": "Trail 40",
+        "piste:difficulty": "intermediate",
+        "piste:grooming": "classic",
+        "piste:name": "40",
+        "piste:ref": "40",
+        "piste:type": "nordic",
+        "sac_scale": "hiking",
+        "ski": "yes",
+        "snowmobile": "no",
+        "surface": "ground",
+        "trail_visibility": "good",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.8996979,
+          45.5358507
+        ]
+      },
+      "id": "way/636971732"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/636971733",
+        "bicycle": "designated",
+        "bridge": "yes",
+        "foot": "designated",
+        "highway": "path",
+        "incline": "down",
+        "layer": "1",
+        "mtb:scale:uphill": "2",
+        "name": "Trail 40",
+        "piste:difficulty": "intermediate",
+        "piste:grooming": "classic",
+        "piste:name": "40",
+        "piste:ref": "40",
+        "piste:type": "nordic",
+        "sac_scale": "hiking",
+        "ski": "yes",
+        "snowmobile": "no",
+        "surface": "wood",
+        "trail_visibility": "good",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.8995876,
+          45.5346698
+        ]
+      },
+      "id": "way/636971733"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/636971735",
+        "bicycle": "designated",
+        "bridge": "yes",
+        "foot": "designated",
+        "highway": "path",
+        "incline": "down",
+        "layer": "1",
+        "mtb:scale:uphill": "2",
+        "name": "Trail 40",
+        "piste:difficulty": "intermediate",
+        "piste:grooming": "classic",
+        "piste:name": "40",
+        "piste:ref": "40",
+        "piste:type": "nordic",
+        "sac_scale": "hiking",
+        "ski": "yes",
+        "snowmobile": "no",
+        "surface": "wood",
+        "trail_visibility": "good",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.9059017,
+          45.5323962
+        ]
+      },
+      "id": "way/636971735"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/636971736",
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "path",
+        "incline": "down",
+        "mtb:scale:uphill": "2",
+        "name": "Trail 40",
+        "piste:difficulty": "intermediate",
+        "piste:grooming": "classic",
+        "piste:name": "40",
+        "piste:ref": "40",
+        "piste:type": "nordic",
+        "sac_scale": "hiking",
+        "ski": "yes",
+        "snowmobile": "no",
+        "surface": "ground",
+        "trail_visibility": "good",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.907374,
+          45.5321869
+        ]
+      },
+      "id": "way/636971736"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/636971737",
+        "bicycle": "designated",
+        "bridge": "yes",
+        "foot": "designated",
+        "highway": "path",
+        "incline": "down",
+        "layer": "1",
+        "mtb:scale:uphill": "2",
+        "name": "Trail 40",
+        "piste:difficulty": "intermediate",
+        "piste:grooming": "classic",
+        "piste:name": "40",
+        "piste:ref": "40",
+        "piste:type": "nordic",
+        "sac_scale": "hiking",
+        "ski": "yes",
+        "snowmobile": "no",
+        "surface": "wood",
+        "trail_visibility": "good",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.9088644,
+          45.5319838
+        ]
+      },
+      "id": "way/636971737"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/636971738",
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "path",
+        "incline": "down",
+        "lit": "no",
+        "mtb:scale": "2",
+        "mtb:scale:uphill": "2",
+        "name": "Trail #40",
+        "piste:difficulty": "intermediate",
+        "piste:grooming": "classic",
+        "piste:name": "40",
+        "piste:ref": "40",
+        "piste:type": "nordic",
+        "ref": "40",
+        "sac_scale": "hiking",
+        "ski": "yes",
+        "snowmobile": "no",
+        "surface": "ground",
+        "trail_visibility": "good",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.9140612,
+          45.5304379
+        ]
+      },
+      "id": "way/636971738"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/636971740",
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "path",
+        "incline": "down",
+        "mtb:scale": "2",
+        "mtb:scale:uphill": "2",
+        "name": "Trail #40",
+        "piste:difficulty": "intermediate",
+        "piste:grooming": "classic;skating",
+        "piste:name": "40",
+        "piste:ref": "40",
+        "piste:type": "nordic",
+        "ref": "40",
+        "sac_scale": "hiking",
+        "ski": "yes",
+        "snowmobile": "no",
+        "surface": "ground",
+        "trail_visibility": "good",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.9230913,
+          45.5275022
+        ]
+      },
+      "id": "way/636971740"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/636971741",
+        "bicycle": "designated",
+        "bridge": "yes",
+        "foot": "designated",
+        "highway": "path",
+        "incline": "down",
+        "layer": "1",
+        "mtb:scale:uphill": "2",
+        "name": "Trail 40",
+        "piste:difficulty": "intermediate",
+        "piste:grooming": "classic;skating",
+        "piste:name": "40",
+        "piste:ref": "40",
+        "piste:type": "nordic",
+        "sac_scale": "hiking",
+        "ski": "yes",
+        "snowmobile": "no",
+        "surface": "ground",
+        "trail_visibility": "good",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.9233406,
+          45.527481
+        ]
+      },
+      "id": "way/636971741"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/647903959",
+        "bicycle:conditional": "no @ (dec-mar)",
+        "centreline": "yes",
+        "foot": "yes",
+        "highway": "path",
+        "incline": "0%",
+        "lit": "no",
+        "network": "Britannia Winter Trail",
+        "oneway": "no",
+        "piste:difficulty": "novice",
+        "piste:grooming": "classic",
+        "piste:name": "New Orchard West",
+        "piste:type": "nordic",
+        "smoothness": "bad",
+        "surface": "asphalt",
+        "width": "2",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7843471,
+          45.3719708
+        ]
+      },
+      "id": "way/647903959"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/664526609",
+        "bicycle": "yes",
+        "highway": "track",
+        "incline": "0%",
+        "motor_vehicle": "no",
+        "mtb:scale:imba": "0",
+        "name": "Chemin des Récoltes",
+        "piste:difficulty": "novice",
+        "piste:grooming": "fatbike",
+        "piste:name": "Mauve",
+        "piste:type": "fatbike",
+        "smoothness": "bad",
+        "surface": "gravel",
+        "tracktype": "grade2",
+        "width": "3",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0405804,
+          45.4919706
+        ]
+      },
+      "id": "way/664526609"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/667749585",
+        "bicycle": "yes",
+        "highway": "track",
+        "incline": "8%",
+        "motor_vehicle": "no",
+        "mtb:scale:imba": "0",
+        "mtb:scale:uphill": "1",
+        "name": "Chemin de l'Érablière",
+        "piste:difficulty": "novice",
+        "piste:grooming": "classic",
+        "piste:type": "fatbike",
+        "smoothness": "bad",
+        "surface": "gravel",
+        "tracktype": "grade2",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0380997,
+          45.4918255
+        ]
+      },
+      "id": "way/667749585"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/682447146",
+        "bicycle": "permissive",
+        "foot": "designated",
+        "highway": "track",
+        "horse": "permissive",
+        "incline": "up",
+        "motor_vehicle": "destination",
+        "mtb:scale": "0",
+        "mtb:scale:imba": "0",
+        "mtb:scale:uphill": "0",
+        "name": "Sentier du Lac-Allen",
+        "piste:grooming": "backcountry",
+        "piste:type": "nordic",
+        "ref": "15",
+        "smoothness": "horrible",
+        "surface": "dirt",
+        "tracktype": "grade4",
+        "width": "2",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.4530549,
+          46.3052541
+        ]
+      },
+      "id": "way/682447146"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/720404326",
+        "bicycle": "no",
+        "highway": "track",
+        "horse": "no",
+        "incline": "up",
+        "piste:type": "skitour",
+        "sac_scale": "hiking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.0529885,
+          49.6282436
+        ]
+      },
+      "id": "way/720404326"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/720404327",
+        "bicycle": "no",
+        "highway": "track",
+        "horse": "no",
+        "incline": "up",
+        "piste:type": "skitour",
+        "sac_scale": "hiking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.0642486,
+          49.6136589
+        ]
+      },
+      "id": "way/720404327"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/735024969",
+        "bicycle": "yes",
+        "highway": "path",
+        "incline": "10%",
+        "motor_vehicle": "no",
+        "mtb:scale": "0",
+        "mtb:scale:imba": "0",
+        "mtb:scale:uphill": "0",
+        "name": "La Renardière",
+        "network": "MontTremblant",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic",
+        "piste:name": "La Renardière",
+        "piste:type": "nordic",
+        "sac_scale": "hiking",
+        "source": "gps measurement",
+        "surface": "unpaved",
+        "trail_visibility": "excellent",
+        "width": "3",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.5141014,
+          46.3186983
+        ]
+      },
+      "id": "way/735024969"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/742875623",
+        "bicycle": "no",
+        "highway": "path",
+        "incline": "up",
+        "name": "L'Alouette",
+        "piste:difficulty": "intermediate",
+        "piste:grooming": "backcountry",
+        "piste:name": "L'Alouette",
+        "piste:oneway": "yes",
+        "piste:ref": "8",
+        "piste:type": "skitour",
+        "surface": "ground",
+        "width": "1",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.230848,
+          45.3228357
+        ]
+      },
+      "id": "way/742875623"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/752137819",
+        "abandoned:railway": "rail",
+        "bicycle": "designated",
+        "centreline": "yes",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "name": "Ottawa River Pathway",
+        "name:fr": "Sentier de la Rivière-des-Outaouais",
+        "network": "Britannia Winter Trail",
+        "operator": "NCC",
+        "piste:difficulty": "novice",
+        "piste:grooming": "classic",
+        "piste:name": "Grandeur Fields",
+        "piste:type": "nordic",
+        "railway": "abandoned",
+        "segregated": "no",
+        "smoothness": "good",
+        "surface": "asphalt",
+        "width": "3",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.8019008,
+          45.3627204
+        ]
+      },
+      "id": "way/752137819"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/752325980",
+        "bicycle": "permissive",
+        "bridge": "yes",
+        "foot": "designated",
+        "highway": "track",
+        "horse": "permissive",
+        "incline": "up",
+        "layer": "1",
+        "motor_vehicle": "destination",
+        "mtb:scale": "0",
+        "mtb:scale:imba": "1",
+        "mtb:scale:uphill": "0",
+        "piste:grooming": "backcountry",
+        "piste:type": "nordic",
+        "smoothness": "horrible",
+        "surface": "wood",
+        "tracktype": "grade4",
+        "width": "3",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.4391123,
+          46.3242383
+        ]
+      },
+      "id": "way/752325980"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/752325981",
+        "bicycle": "permissive",
+        "foot": "designated",
+        "highway": "track",
+        "horse": "permissive",
+        "incline": "up",
+        "motor_vehicle": "destination",
+        "mtb:scale": "0",
+        "mtb:scale:imba": "1",
+        "mtb:scale:uphill": "0",
+        "piste:grooming": "backcountry",
+        "piste:type": "nordic",
+        "ref": "15",
+        "smoothness": "horrible",
+        "surface": "dirt",
+        "tracktype": "grade4",
+        "width": "3",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.4327661,
+          46.3271173
+        ]
+      },
+      "id": "way/752325981"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/769541348",
+        "highway": "track",
+        "incline": "down",
+        "name": "Main Trail (Snow Shoe)",
+        "piste:grooming": "backcountry",
+        "piste:type": "hike",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.6951968,
+          49.8674912
+        ]
+      },
+      "id": "way/769541348"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/778682325",
+        "access": "no",
+        "foot": "yes",
+        "highway": "footway",
+        "incline": "0%",
+        "name": "Petit Duc",
+        "piste:grooming": "classic",
+        "piste:type": "hike",
+        "surface": "dirt",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.3422343,
+          45.5519242
+        ]
+      },
+      "id": "way/778682325"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/837982865",
+        "bicycle": "no",
+        "highway": "path",
+        "incline": "30%",
+        "motor_vehicle": "no",
+        "piste:grooming": "backcountry",
+        "piste:type": "hike",
+        "sac_scale": "mountain_hiking",
+        "surface": "gravel",
+        "width": "2",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.0095585,
+          45.2271407
+        ]
+      },
+      "id": "way/837982865"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/892391482",
+        "incline": "down",
+        "piste:type": "steps",
+        "sport": "ice_skating",
+        "surface": "rubber",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.13059,
+          49.8861873
+        ]
+      },
+      "id": "way/892391482"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/901381493",
+        "access": "permissive",
+        "bicycle": "no",
+        "foot": "yes",
+        "highway": "path",
+        "horse": "no",
+        "incline": "0%",
+        "motor_vehicle": "no",
+        "network": "ValDavidbackcountry",
+        "piste:grooming": "backcountry",
+        "piste:type": "nordic",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1449954,
+          46.0265212
+        ]
+      },
+      "id": "way/901381493"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/910064722",
+        "access": "permissive",
+        "bicycle": "yes",
+        "description": "The Last Grizzly is a downhill flow trail in Cypress Hills Provincial Park.",
+        "foot": "no",
+        "highway": "path",
+        "horse": "no",
+        "incline": "down",
+        "motor_vehicle": "no",
+        "mtb:scale:imba": "2",
+        "name": "Last Grizzly",
+        "piste:type": "downhill",
+        "surface": "dirt",
+        "width": "1.5",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.2774091,
+          49.6557433
+        ]
+      },
+      "id": "way/910064722"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/916832744",
+        "bicycle": "no",
+        "highway": "path",
+        "incline": "up",
+        "name": "L'Alouette",
+        "piste:difficulty": "intermediate",
+        "piste:grooming": "backcountry",
+        "piste:name": "L'Alouette",
+        "piste:ref": "8",
+        "piste:type": "skitour",
+        "surface": "ground",
+        "width": "1",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.23432,
+          45.3251614
+        ]
+      },
+      "id": "way/916832744"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/934859760",
+        "highway": "path",
+        "incline": "10%",
+        "mtb:scale:imba": "1",
+        "mtb:scale:uphill": "2",
+        "name": "L'Express",
+        "piste:grooming": "classic",
+        "piste:name": "Rose",
+        "piste:ref": "7",
+        "piste:type": "fatbike",
+        "surface": "gravel",
+        "width": "2",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.045258,
+          45.4921874
+        ]
+      },
+      "id": "way/934859760"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/958255315",
+        "description": "The first black technical trail to open at Hidden Valley Ski Resort in the Cypress Hills. Please note this is a difficult challenging technical trail. Be confident in your skills before attempting this trail.",
+        "foot": "no",
+        "highway": "path",
+        "horse": "no",
+        "incline": "down",
+        "mtb:scale:imba": "3",
+        "name": "Tragically Steep",
+        "piste:type": "downhill",
+        "surface": "ground",
+        "width": "0.3",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.2655518,
+          49.6536636
+        ]
+      },
+      "id": "way/958255315"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/962360524",
+        "description": "A Back Technical Downhill Mountain Bike Trail",
+        "highway": "path",
+        "horse": "no",
+        "incline": "down",
+        "mtb:scale:imba": "3",
+        "name": "Red Serge",
+        "piste:type": "downhill",
+        "surface": "ground",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.2647732,
+          49.6518197
+        ]
+      },
+      "id": "way/962360524"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/998484877",
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "up,_down,_10%",
+        "lit": "no",
+        "name": "Great Northern Trail",
+        "network": "Nelson Nordic Apex Trails",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "Cottonwood Extension",
+        "piste:type": "nordic",
+        "railway": "abandoned",
+        "source": "Bing",
+        "surface": "gravel",
+        "trail_visibility": "excellent",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.2362041,
+          49.4214952
+        ]
+      },
+      "id": "way/998484877"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1002668240",
+        "description": "Bunny Hug is a green flow trail that starts one third of the way up the climb trail sorry. Great for beginners.",
+        "highway": "path",
+        "horse": "no",
+        "incline": "down",
+        "mtb:scale:imba": "1",
+        "name": "Bunny Hug",
+        "piste:type": "downhill",
+        "surface": "dirt",
+        "width": "1.5",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.2638589,
+          49.6581852
+        ]
+      },
+      "id": "way/1002668240"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1002675529",
+        "description": "Hoser is a black technical downhill trail.",
+        "highway": "path",
+        "horse": "no",
+        "incline": "down",
+        "mtb:scale:imba": "3",
+        "name": "Hoser",
+        "piste:type": "downhill",
+        "sac_scale": "hiking",
+        "surface": "dirt",
+        "width": "0.5",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.2659729,
+          49.6558479
+        ]
+      },
+      "id": "way/1002675529"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1002679465",
+        "description": "Mitt Nibler is a green flow trail.",
+        "highway": "path",
+        "horse": "no",
+        "incline": "down",
+        "mtb:scale:imba": "1",
+        "name": "Mitt Nibler",
+        "piste:type": "downhill",
+        "sac_scale": "hiking",
+        "surface": "dirt",
+        "width": "1.5",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.2644249,
+          49.6508519
+        ]
+      },
+      "id": "way/1002679465"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1002683714",
+        "description": "Great White is a combination flow and technical downhill trail",
+        "highway": "path",
+        "horse": "no",
+        "incline": "down",
+        "mtb:scale:imba": "1",
+        "name": "Great White",
+        "piste:type": "downhill",
+        "sac_scale": "hiking",
+        "surface": "dirt",
+        "width": "1",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.2664135,
+          49.6502176
+        ]
+      },
+      "id": "way/1002683714"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1002687040",
+        "description": "Mack Jacket is a blue flow trail",
+        "highway": "path",
+        "horse": "no",
+        "incline": "down",
+        "mtb:scale:imba": "2",
+        "name": "Mack Jacket",
+        "piste:type": "downhill",
+        "sac_scale": "hiking",
+        "surface": "dirt",
+        "width": "1.5",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.2663056,
+          49.6499091
+        ]
+      },
+      "id": "way/1002687040"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1010007995",
+        "abandoned:railway": "rail",
+        "bicycle": "designated",
+        "centreline": "yes",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "name": "Ottawa River Pathway",
+        "network": "Britannia Winter Trail",
+        "operator": "NCC",
+        "piste:difficulty": "novice",
+        "piste:grooming": "classic",
+        "piste:name": "Britannia Beach",
+        "piste:type": "nordic",
+        "railway": "abandoned",
+        "segregated": "no",
+        "smoothness": "good",
+        "surface": "asphalt",
+        "width": "3",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7993501,
+          45.3644676
+        ]
+      },
+      "id": "way/1010007995"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1010007997",
+        "bicycle": "designated",
+        "bicycle:conditional": "no @ (dec-mar)",
+        "centreline": "yes",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "name": "Ottawa River Pathway",
+        "network": "Britannia Winter Trail",
+        "operator": "NCC",
+        "piste:difficulty": "novice",
+        "piste:grooming": "classic",
+        "piste:name": "Lincoln Heights to Underpass",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "smoothness": "good",
+        "source": "Bing",
+        "surface": "asphalt",
+        "width": "3",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7837901,
+          45.3741443
+        ]
+      },
+      "id": "way/1010007997"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1010007998",
+        "bicycle:conditional": "no @ (dec-mar)",
+        "centreline": "yes",
+        "foot": "yes",
+        "highway": "path",
+        "incline": "0%",
+        "lit": "no",
+        "network": "Britannia Winter Trail",
+        "oneway": "no",
+        "piste:difficulty": "novice",
+        "piste:grooming": "classic",
+        "piste:name": "Woodroffe to Cleary",
+        "piste:type": "nordic",
+        "smoothness": "bad",
+        "surface": "asphalt",
+        "width": "2",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7742091,
+          45.3816244
+        ]
+      },
+      "id": "way/1010007998"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1010007999",
+        "bicycle": "designated",
+        "bicycle:conditional": "no @ (dec-mar)",
+        "centreline": "yes",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "name": "Ottawa River Pathway",
+        "network": "Britannia Winter Trail",
+        "operator": "NCC",
+        "piste:difficulty": "novice",
+        "piste:grooming": "classic",
+        "piste:name": "Deschenes Rapids Lookout",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "smoothness": "good",
+        "source": "Bing",
+        "surface": "asphalt",
+        "width": "3",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.780331,
+          45.377332
+        ]
+      },
+      "id": "way/1010007999"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1013864231",
+        "bicycle": "yes",
+        "flood_prone": "yes",
+        "foot": "yes",
+        "hgv": "no",
+        "highway": "path",
+        "incline": "0%",
+        "lit": "no",
+        "network": "Kichi Sibi",
+        "oneway": "no",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "Dominion Access",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "smoothness": "bad",
+        "surface": "asphalt",
+        "width": "2",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7601134,
+          45.3945494
+        ]
+      },
+      "id": "way/1013864231"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1013864234",
+        "bicycle": "designated",
+        "bicycle:conditional": "no @ (dec-mar)",
+        "centreline": "yes",
+        "fatbike": "yes",
+        "fixme": "SJAM winter path, groomed for skiing, can be used for fat biking",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "name": "Ottawa River Pathway",
+        "network": "Kichi Sibi",
+        "operator": "NCC",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "Kichi Sibi West",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "smoothness": "good",
+        "source": "Bing;survey",
+        "surface": "asphalt",
+        "width": "3",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7595821,
+          45.400452
+        ]
+      },
+      "id": "way/1013864234"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1013864240",
+        "bicycle": "designated",
+        "bicycle:conditional": "no @ (dec-mar)",
+        "centreline": "yes",
+        "fatbike": "yes",
+        "fixme": "SJAM winter path, groomed for skiing, can be used for fat biking",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "name": "Ottawa River Pathway",
+        "network": "Kichi Sibi",
+        "operator": "NCC",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "Kichi Sibi West",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "smoothness": "good",
+        "source": "Bing;survey",
+        "surface": "asphalt",
+        "width": "3",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7590048,
+          45.4008392
+        ]
+      },
+      "id": "way/1013864240"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1013864241",
+        "bicycle": "designated",
+        "bicycle:conditional": "no @ (dec-mar)",
+        "centreline": "yes",
+        "fatbike": "yes",
+        "fixme": "SJAM winter path, groomed for skiing, can be used for fat biking",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "name": "Ottawa River Pathway",
+        "network": "Kichi Sibi",
+        "operator": "NCC",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "Kichi Sibi West",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "smoothness": "good",
+        "source": "Bing;survey",
+        "surface": "asphalt",
+        "width": "3",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7563979,
+          45.4039727
+        ]
+      },
+      "id": "way/1013864241"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1013864243",
+        "bicycle": "designated",
+        "bicycle:conditional": "no @ (dec-mar)",
+        "centreline": "yes",
+        "fatbike": "yes",
+        "flood_prone": "yes",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "name": "Ottawa River Pathway",
+        "network": "Kichi Sibi",
+        "operator": "NCC",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "Kichi Sibi West",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "smoothness": "good",
+        "surface": "asphalt",
+        "width": "3",
+        "winter_service": "no",
+        "winter_service:quality": "good",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.749255,
+          45.4059381
+        ]
+      },
+      "id": "way/1013864243"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1013864244",
+        "bicycle": "designated",
+        "bicycle:conditional": "no @ (dec-mar)",
+        "centreline": "yes",
+        "fatbike": "yes",
+        "flood_prone": "yes",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "name": "Ottawa River Pathway",
+        "network": "Kichi Sibi",
+        "operator": "NCC",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "Kichi Sibi West",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "smoothness": "good",
+        "surface": "asphalt",
+        "width": "3",
+        "winter_service": "no",
+        "winter_service:quality": "good",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7456337,
+          45.4081365
+        ]
+      },
+      "id": "way/1013864244"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1013864246",
+        "bicycle": "designated",
+        "flood_prone": "yes",
+        "foot": "designated",
+        "hgv": "no",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "network": "Kichi Sibi",
+        "oneway": "no",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "Selby Plain Loop",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "smoothness": "bad",
+        "surface": "asphalt",
+        "width": "2",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7599646,
+          45.395936
+        ]
+      },
+      "id": "way/1013864246"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1013864250",
+        "bicycle": "yes",
+        "flood_prone": "yes",
+        "foot": "yes",
+        "hgv": "no",
+        "incline": "0%",
+        "lit": "no",
+        "network": "Kichi Sibi",
+        "oneway": "no",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "Selby Plain Loop",
+        "piste:type": "nordic",
+        "seasonal": "winter",
+        "segregated": "no",
+        "smoothness": "bad",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7601475,
+          45.3981511
+        ]
+      },
+      "id": "way/1013864250"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1013864265",
+        "bicycle": "designated",
+        "bicycle:conditional": "no @ (dec-mar)",
+        "centreline": "yes",
+        "fatbike": "yes",
+        "flood_prone": "yes",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "name": "Ottawa River Pathway",
+        "network": "Kichi Sibi",
+        "operator": "NCC",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "Kichi Sibi West",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "smoothness": "good",
+        "surface": "asphalt",
+        "width": "3",
+        "winter_service": "no",
+        "winter_service:quality": "good",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7429743,
+          45.4101551
+        ]
+      },
+      "id": "way/1013864265"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1013864266",
+        "bicycle": "designated",
+        "bicycle:conditional": "no @ (dec-mar)",
+        "centreline": "yes",
+        "fatbike": "yes",
+        "flood_prone": "yes",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "name": "Ottawa River Pathway",
+        "network": "Kichi Sibi",
+        "operator": "NCC",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "Kichi Sibi East",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "smoothness": "good",
+        "surface": "asphalt",
+        "width": "3",
+        "winter_service": "no",
+        "winter_service:quality": "good",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7225614,
+          45.4122154
+        ]
+      },
+      "id": "way/1013864266"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1013864272",
+        "bicycle": "designated",
+        "bicycle:conditional": "no @ (dec-mar)",
+        "centreline": "yes",
+        "fatbike": "yes",
+        "flood_prone": "yes",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "name": "Ottawa River Pathway",
+        "network": "Kichi Sibi",
+        "operator": "NCC",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "Kichi Sibi East",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "smoothness": "good",
+        "surface": "asphalt",
+        "width": "3",
+        "winter_service": "no",
+        "winter_service:quality": "good",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.726405,
+          45.4114925
+        ]
+      },
+      "id": "way/1013864272"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1019450972",
+        "bicycle": "dismount",
+        "highway": "footway",
+        "horse": "no",
+        "incline": "up",
+        "motor_vehicle": "no",
+        "name": "Sentiers de l'Escapade - La foulée du cerf",
+        "piste:difficulty": "intermediate",
+        "piste:grooming": "backcountry",
+        "piste:type": "hike",
+        "sac_scale": "hiking",
+        "surface": "ground",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.2685902,
+          45.4647537
+        ]
+      },
+      "id": "way/1019450972"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1021518696",
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "up,_down,_10%",
+        "name": "Great Northern Trail",
+        "network": "Nelson Nordic Apex Trails",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "Cottonwood Dog Trail",
+        "piste:type": "nordic",
+        "railway": "abandoned",
+        "source": "Bing",
+        "surface": "gravel",
+        "trail_visibility": "excellent",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.2498862,
+          49.4288519
+        ]
+      },
+      "id": "way/1021518696"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1023801373",
+        "abandoned:railway": "rail",
+        "bicycle": "designated",
+        "centreline": "yes",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "name": "Ottawa River Pathway",
+        "name:fr": "Sentier de la Rivière-des-Outaouais",
+        "network": "Britannia Winter Trail",
+        "operator": "NCC",
+        "piste:difficulty": "novice",
+        "piste:grooming": "classic",
+        "piste:name": "Grandeur Fields",
+        "piste:type": "nordic",
+        "railway": "abandoned",
+        "segregated": "no",
+        "smoothness": "good",
+        "surface": "asphalt",
+        "width": "3",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.8032415,
+          45.3615377
+        ]
+      },
+      "id": "way/1023801373"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1023801374",
+        "abandoned:railway": "rail",
+        "bicycle": "designated",
+        "centreline": "yes",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "name": "Ottawa River Pathway",
+        "network": "Britannia Winter Trail",
+        "operator": "NCC",
+        "piste:difficulty": "novice",
+        "piste:grooming": "classic",
+        "piste:name": "Britannia Beach",
+        "piste:type": "nordic",
+        "railway": "abandoned",
+        "segregated": "no",
+        "smoothness": "good",
+        "surface": "asphalt",
+        "width": "3",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.8006991,
+          45.3636293
+        ]
+      },
+      "id": "way/1023801374"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1023801375",
+        "abandoned:railway": "rail",
+        "bicycle": "designated",
+        "centreline": "yes",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "name": "Ottawa River Pathway",
+        "network": "Britannia Winter Trail",
+        "operator": "NCC",
+        "piste:difficulty": "novice",
+        "piste:grooming": "classic",
+        "piste:name": "Lincoln Heights",
+        "piste:type": "nordic",
+        "railway": "abandoned",
+        "segregated": "no",
+        "smoothness": "good",
+        "surface": "asphalt",
+        "width": "3",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7895189,
+          45.369965
+        ]
+      },
+      "id": "way/1023801375"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1023801376",
+        "abandoned:railway": "rail",
+        "centreline": "yes",
+        "foot": "yes",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "name": "Ottawa River Pathway",
+        "network": "Britannia Winter Trail",
+        "operator": "NCC",
+        "piste:difficulty": "novice",
+        "piste:grooming": "classic",
+        "piste:name": "Lincoln Heights",
+        "piste:type": "nordic",
+        "railway": "abandoned",
+        "segregated": "no",
+        "smoothness": "good",
+        "surface": "asphalt",
+        "width": "3",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7867929,
+          45.371459
+        ]
+      },
+      "id": "way/1023801376"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1023801377",
+        "bicycle": "designated",
+        "centreline": "yes",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "name": "Ottawa River Pathway",
+        "network": "Britannia Winter Trail",
+        "operator": "NCC",
+        "piste:difficulty": "novice",
+        "piste:grooming": "classic",
+        "piste:name": "Britannia Beach",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "smoothness": "good",
+        "surface": "asphalt",
+        "width": "3",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7972774,
+          45.3654331
+        ]
+      },
+      "id": "way/1023801377"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1024007007",
+        "bicycle": "no",
+        "fixme": "Tracé approximatif, nom et difficulté à préciser, nouvelle piste pour hiver 2021-2022",
+        "highway": "path",
+        "incline": "up",
+        "name": "La Mille-Pattes",
+        "piste:difficulty": "intermediate",
+        "piste:grooming": "backcountry",
+        "piste:name": "Le Mille-Pattes",
+        "piste:oneway": "yes",
+        "piste:ref": "11",
+        "piste:type": "skitour",
+        "surface": "ground",
+        "width": "1",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.235092,
+          45.3169634
+        ]
+      },
+      "id": "way/1024007007"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1025327942",
+        "bicycle": "designated",
+        "bicycle:conditional": "no @ (dec-mar)",
+        "centreline": "yes",
+        "fatbike": "yes",
+        "flood_prone": "yes",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "name": "Ottawa River Pathway",
+        "network": "Kichi Sibi",
+        "operator": "NCC",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "Kichi Sibi West",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "smoothness": "good",
+        "surface": "asphalt",
+        "width": "3",
+        "winter_service": "no",
+        "winter_service:quality": "good",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7449389,
+          45.4093006
+        ]
+      },
+      "id": "way/1025327942"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1025327944",
+        "bicycle": "designated",
+        "bicycle:conditional": "no @ (dec-mar)",
+        "centreline": "yes",
+        "fatbike": "yes",
+        "flood_prone": "yes",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "name": "Ottawa River Pathway",
+        "network": "Kichi Sibi",
+        "operator": "NCC",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "Kichi Sibi West",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "smoothness": "good",
+        "surface": "asphalt",
+        "width": "3",
+        "winter_service": "no",
+        "winter_service:quality": "good",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7376974,
+          45.411592
+        ]
+      },
+      "id": "way/1025327944"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1025327945",
+        "bicycle": "designated",
+        "bicycle:conditional": "no @ (dec-mar)",
+        "centreline": "yes",
+        "fatbike": "yes",
+        "flood_prone": "yes",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "name": "Ottawa River Pathway",
+        "network": "Kichi Sibi",
+        "operator": "NCC",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "Kichi Sibi West",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "smoothness": "good",
+        "surface": "asphalt",
+        "width": "3",
+        "winter_service": "no",
+        "winter_service:quality": "good",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7399357,
+          45.4108658
+        ]
+      },
+      "id": "way/1025327945"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1025327948",
+        "bicycle": "designated",
+        "bicycle:conditional": "no @ (dec-mar)",
+        "centreline": "yes",
+        "fatbike": "yes",
+        "flood_prone": "yes",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "name": "Ottawa River Pathway",
+        "network": "Kichi Sibi",
+        "opening_date": "2024-12-11",
+        "operator": "NCC",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "Kichi Sibi East",
+        "piste:type": "nordic",
+        "smoothness": "good",
+        "surface": "asphalt",
+        "width": "3",
+        "winter_service": "no",
+        "winter_service:quality": "good",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7205937,
+          45.4128876
+        ]
+      },
+      "id": "way/1025327948"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1037341115",
+        "bicycle": "no",
+        "highway": "path",
+        "incline": "up",
+        "name": "L'Hermine",
+        "piste:difficulty": "intermediate",
+        "piste:grooming": "backcountry",
+        "piste:name": "L'Hermine",
+        "piste:oneway": "yes",
+        "piste:ref": "7",
+        "piste:type": "skitour",
+        "surface": "ground",
+        "width": "1",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.2302974,
+          45.3202226
+        ]
+      },
+      "id": "way/1037341115"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1052361700",
+        "incline": "up",
+        "lit": "no",
+        "name": "Velvet Gully",
+        "piste:difficulty": "intermediate",
+        "piste:type": "downhill",
+        "route": "piste",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.9444704,
+          49.3768071
+        ]
+      },
+      "id": "way/1052361700"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1103228237",
+        "bicycle": "no",
+        "incline": "up",
+        "name": "L'Alouette",
+        "piste:difficulty": "intermediate",
+        "piste:grooming": "backcountry",
+        "piste:name": "L'Alouette",
+        "piste:oneway": "yes",
+        "piste:ref": "8",
+        "piste:type": "skitour",
+        "width": "1",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.2282988,
+          45.3227316
+        ]
+      },
+      "id": "way/1103228237"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1109696075",
+        "description": "QVN Yellow bowl loop - Allows for extended yellow loop distance",
+        "horse": "no",
+        "incline": "down",
+        "lit": "no",
+        "name": "Blue",
+        "network": "QVNordic",
+        "oneway": "yes",
+        "piste:difficulty": "intermediate",
+        "piste:grooming": "classic;skating",
+        "piste:type": "nordic",
+        "surface": "grass",
+        "width": "5",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.8515906,
+          50.6500822
+        ]
+      },
+      "id": "way/1109696075"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1123024159",
+        "bicycle:conditional": "no @ (dec-mar)",
+        "centreline": "yes",
+        "foot": "yes",
+        "highway": "path",
+        "incline": "0%",
+        "lit": "no",
+        "network": "Britannia Winter Trail",
+        "oneway": "no",
+        "piste:difficulty": "novice",
+        "piste:grooming": "classic",
+        "piste:name": "New Orchard West",
+        "piste:type": "nordic",
+        "smoothness": "bad",
+        "surface": "asphalt",
+        "width": "2",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7835305,
+          45.3708528
+        ]
+      },
+      "id": "way/1123024159"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1123024160",
+        "bicycle:conditional": "no @ (dec-mar)",
+        "centreline": "yes",
+        "foot": "yes",
+        "highway": "path",
+        "incline": "0%",
+        "lit": "no",
+        "network": "Britannia Winter Trail",
+        "oneway": "no",
+        "piste:difficulty": "novice",
+        "piste:grooming": "classic+skating",
+        "piste:name": "New Orchard West",
+        "piste:type": "nordic",
+        "smoothness": "bad",
+        "surface": "asphalt",
+        "width": "2",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7843035,
+          45.3731822
+        ]
+      },
+      "id": "way/1123024160"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1123024161",
+        "bicycle:conditional": "no @ (dec-mar)",
+        "centreline": "yes",
+        "foot": "yes",
+        "highway": "path",
+        "incline": "0%",
+        "lit": "no",
+        "name": "Pinecrest Creek Pathway",
+        "network": "Britannia Winter Trail",
+        "oneway": "no",
+        "piste:difficulty": "novice",
+        "piste:grooming": "classic",
+        "piste:name": "New Orchard West",
+        "piste:type": "nordic",
+        "smoothness": "bad",
+        "surface": "asphalt",
+        "width": "2",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7838364,
+          45.3734438
+        ]
+      },
+      "id": "way/1123024161"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1123024162",
+        "bicycle:conditional": "no @ (dec-mar)",
+        "centreline": "yes",
+        "foot": "yes",
+        "highway": "path",
+        "incline": "0%",
+        "lit": "no",
+        "network": "Britannia Winter Trail",
+        "oneway": "no",
+        "piste:difficulty": "novice",
+        "piste:grooming": "classic",
+        "piste:name": "New Orchard West",
+        "piste:type": "nordic",
+        "smoothness": "bad",
+        "surface": "asphalt",
+        "width": "2",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7833027,
+          45.3739171
+        ]
+      },
+      "id": "way/1123024162"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1123024163",
+        "bicycle:conditional": "no @ (dec-mar)",
+        "centreline": "yes",
+        "foot": "yes",
+        "highway": "path",
+        "incline": "0%",
+        "lit": "no",
+        "network": "Britannia Winter Trail",
+        "oneway": "no",
+        "piste:difficulty": "novice",
+        "piste:grooming": "classic",
+        "piste:name": "New Orchard West",
+        "piste:type": "nordic",
+        "smoothness": "bad",
+        "surface": "asphalt",
+        "width": "2",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7814843,
+          45.3750746
+        ]
+      },
+      "id": "way/1123024163"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1124877978",
+        "bicycle:conditional": "no @ (dec-mar)",
+        "centreline": "yes",
+        "foot": "yes",
+        "highway": "path",
+        "incline": "0%",
+        "lit": "no",
+        "name": "Pinecrest Creek Pathway",
+        "network": "Britannia Winter Trail",
+        "oneway": "no",
+        "piste:difficulty": "novice",
+        "piste:grooming": "classic;skating",
+        "piste:name": "New Orchard West",
+        "piste:type": "nordic",
+        "smoothness": "bad",
+        "surface": "asphalt",
+        "width": "2",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.783334,
+          45.3704483
+        ]
+      },
+      "id": "way/1124877978"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1124879537",
+        "abandoned:railway": "rail",
+        "bicycle": "designated",
+        "centreline": "yes",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "name": "Ottawa River Pathway",
+        "network": "Britannia Winter Trail",
+        "operator": "NCC",
+        "piste:difficulty": "novice",
+        "piste:grooming": "classic",
+        "piste:name": "Lincoln Heights",
+        "piste:type": "nordic",
+        "railway": "abandoned",
+        "segregated": "no",
+        "smoothness": "good",
+        "surface": "asphalt",
+        "width": "3",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7872445,
+          45.3712
+        ]
+      },
+      "id": "way/1124879537"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1124879538",
+        "bicycle:conditional": "no @ (dec-mar)",
+        "centreline": "yes",
+        "foot": "yes",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "name": "Ottawa River Pathway",
+        "network": "Britannia Winter Trail",
+        "operator": "NCC",
+        "piste:difficulty": "novice",
+        "piste:grooming": "classic",
+        "piste:name": "Lincoln Heights",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "smoothness": "good",
+        "source": "Bing",
+        "surface": "asphalt",
+        "width": "3",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7864677,
+          45.3717953
+        ]
+      },
+      "id": "way/1124879538"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1127334100",
+        "bicycle": "no",
+        "fixme": "Tracé approximatif, nom et difficulté à préciser, nouvelle piste pour hiver 2021-2022",
+        "highway": "path",
+        "incline": "up",
+        "name": "La Mille-Pattes",
+        "piste:difficulty": "intermediate",
+        "piste:grooming": "backcountry",
+        "piste:name": "Le Mille-Pattes",
+        "piste:oneway": "yes",
+        "piste:ref": "11",
+        "piste:type": "skitour",
+        "surface": "ground",
+        "width": "1",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.2348575,
+          45.3169858
+        ]
+      },
+      "id": "way/1127334100"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1130736328",
+        "bicycle": "designated",
+        "bicycle:conditional": "no @ (dec-mar)",
+        "centreline": "yes",
+        "fatbike": "yes",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "name": "Ottawa River Pathway",
+        "network": "Kichi Sibi",
+        "operator": "NCC",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "Kichi Sibi West",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "smoothness": "good",
+        "surface": "asphalt",
+        "width": "3",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7546341,
+          45.4045914
+        ]
+      },
+      "id": "way/1130736328"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1132948788",
+        "bicycle": "designated",
+        "flood_prone": "yes",
+        "foot": "designated",
+        "hgv": "no",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "network": "Kichi Sibi",
+        "oneway": "no",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "Selby Plain Loop",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "smoothness": "bad",
+        "surface": "asphalt",
+        "width": "2",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7599502,
+          45.3987079
+        ]
+      },
+      "id": "way/1132948788"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1135492547",
+        "bicycle": "designated",
+        "bicycle:conditional": "no @ (dec-mar)",
+        "centreline": "yes",
+        "fatbike": "yes",
+        "flood_prone": "yes",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "name": "Ottawa River Pathway",
+        "network": "Kichi Sibi",
+        "operator": "NCC",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "Kichi Sibi West",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "smoothness": "good",
+        "surface": "asphalt",
+        "width": "3",
+        "winter_service": "no",
+        "winter_service:quality": "good",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7311295,
+          45.4106435
+        ]
+      },
+      "id": "way/1135492547"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1135492548",
+        "bicycle": "designated",
+        "bicycle:conditional": "no @ (dec-mar)",
+        "centreline": "yes",
+        "fatbike": "yes",
+        "flood_prone": "yes",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "name": "Ottawa River Pathway",
+        "network": "Kichi Sibi",
+        "operator": "NCC",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "Kichi Sibi West",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "smoothness": "good",
+        "surface": "asphalt",
+        "width": "3",
+        "winter_service": "no",
+        "winter_service:quality": "good",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7331122,
+          45.4111558
+        ]
+      },
+      "id": "way/1135492548"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1135492552",
+        "bicycle": "designated",
+        "bicycle:conditional": "no @ (dec-mar)",
+        "centreline": "yes",
+        "fatbike": "yes",
+        "flood_prone": "yes",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "name": "Ottawa River Pathway",
+        "network": "Kichi Sibi",
+        "operator": "NCC",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "Kichi Sibi West",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "smoothness": "good",
+        "surface": "asphalt",
+        "width": "3",
+        "winter_service": "no",
+        "winter_service:quality": "good",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7335377,
+          45.4115319
+        ]
+      },
+      "id": "way/1135492552"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1135492560",
+        "bicycle": "yes",
+        "flood_prone": "yes",
+        "foot": "yes",
+        "hgv": "no",
+        "incline": "0%",
+        "lit": "no",
+        "network": "Kichi Sibi",
+        "oneway": "no",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "Selby Plain Loop",
+        "piste:type": "nordic",
+        "seasonal": "winter",
+        "segregated": "no",
+        "smoothness": "bad",
+        "surface": "asphalt",
+        "width": "2",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7580847,
+          45.3998928
+        ]
+      },
+      "id": "way/1135492560"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1137375139",
+        "bicycle": "designated",
+        "bicycle:conditional": "no @ (dec-mar)",
+        "centreline": "yes",
+        "fatbike": "yes",
+        "flood_prone": "yes",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "name": "Ottawa River Pathway",
+        "network": "Kichi Sibi",
+        "operator": "NCC",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "Kichi Sibi West",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "smoothness": "good",
+        "surface": "asphalt",
+        "width": "3",
+        "winter_service": "no",
+        "winter_service:quality": "good",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7341517,
+          45.4123175
+        ]
+      },
+      "id": "way/1137375139"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1137375140",
+        "bicycle": "designated",
+        "bicycle:conditional": "no @ (dec-mar)",
+        "centreline": "yes",
+        "fatbike": "yes",
+        "flood_prone": "yes",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "name": "Ottawa River Pathway",
+        "network": "Kichi Sibi",
+        "operator": "NCC",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "Kichi Sibi West",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "smoothness": "good",
+        "surface": "asphalt",
+        "width": "3",
+        "winter_service": "no",
+        "winter_service:quality": "good",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7362205,
+          45.4123276
+        ]
+      },
+      "id": "way/1137375140"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1144841932",
+        "bicycle": "designated",
+        "bicycle:conditional": "no @ (dec-mar)",
+        "centreline": "yes",
+        "fatbike": "yes",
+        "flood_prone": "yes",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "name": "Ottawa River Pathway",
+        "network": "Kichi Sibi",
+        "opening_date": "2024-12-11",
+        "operator": "NCC",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "Kichi Sibi East",
+        "piste:type": "nordic",
+        "smoothness": "good",
+        "surface": "asphalt",
+        "width": "3",
+        "winter_service": "no",
+        "winter_service:quality": "good",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.720081,
+          45.4133638
+        ]
+      },
+      "id": "way/1144841932"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1190646094",
+        "abandoned:railway": "rail",
+        "bicycle": "designated",
+        "centreline": "yes",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "name": "Ottawa River Pathway",
+        "network": "Britannia Winter Trail",
+        "operator": "NCC",
+        "piste:difficulty": "novice",
+        "piste:grooming": "classic",
+        "piste:name": "Britannia Beach",
+        "piste:type": "nordic",
+        "railway": "abandoned",
+        "segregated": "no",
+        "smoothness": "good",
+        "surface": "asphalt",
+        "width": "3",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7982258,
+          45.3651218
+        ]
+      },
+      "id": "way/1190646094"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1190646095",
+        "bicycle": "designated",
+        "centreline": "yes",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "name": "Ottawa River Pathway",
+        "network": "Britannia Winter Trail",
+        "operator": "NCC",
+        "piste:difficulty": "novice",
+        "piste:grooming": "classic",
+        "piste:name": "Lincoln Heights",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "smoothness": "good",
+        "surface": "asphalt",
+        "width": "3",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7962292,
+          45.3660622
+        ]
+      },
+      "id": "way/1190646095"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1192176880",
+        "centreline": "yes",
+        "foot": "yes",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "name": "Ottawa River Pathway",
+        "network": "Britannia Winter Trail",
+        "operator": "NCC",
+        "piste:difficulty": "novice",
+        "piste:grooming": "classic",
+        "piste:name": "Lincoln Heights",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "smoothness": "good",
+        "surface": "asphalt",
+        "width": "3",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.786578,
+          45.371625
+        ]
+      },
+      "id": "way/1192176880"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1227466831",
+        "description": "QVN Yellow bowl loop - Allows for extended yellow loop distance",
+        "horse": "no",
+        "incline": "down",
+        "lit": "no",
+        "name": "Blue",
+        "network": "QVNordic",
+        "oneway": "yes",
+        "piste:difficulty": "intermediate",
+        "piste:grooming": "classic;skating",
+        "piste:type": "nordic",
+        "surface": "grass",
+        "width": "5",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.8512242,
+          50.649752
+        ]
+      },
+      "id": "way/1227466831"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1228764065",
+        "bicycle": "yes",
+        "foot": "designated",
+        "highway": "track",
+        "horse": "permissive",
+        "incline": "up",
+        "motor_vehicle": "private",
+        "mtb:scale": "1",
+        "mtb:scale:uphill": "0",
+        "name": "Le Boule",
+        "network": "MontTremblant",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic",
+        "piste:name": "Le Boulé",
+        "piste:type": "nordic",
+        "ref": "15",
+        "smoothness": "horrible",
+        "surface": "dirt",
+        "tracktype": "grade4",
+        "width": "3",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.4823996,
+          46.2990176
+        ]
+      },
+      "id": "way/1228764065"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1233472744",
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "path",
+        "horse": "yes",
+        "incline": "down",
+        "motor_vehicle": "no",
+        "mtb:scale:imba": "2",
+        "patrolled": "no",
+        "piste:grooming": "classic",
+        "piste:oneway": "no",
+        "piste:type": "hike",
+        "sac_scale": "hiking",
+        "surface": "ground",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.3952707,
+          46.8525204
+        ]
+      },
+      "id": "way/1233472744"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1239912627",
+        "bicycle": "designated",
+        "centreline": "yes",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "name": "Ottawa River Pathway",
+        "network": "Britannia Winter Trail",
+        "operator": "NCC",
+        "piste:difficulty": "novice",
+        "piste:grooming": "classic",
+        "piste:name": "Howe Heights",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "smoothness": "good",
+        "surface": "asphalt",
+        "width": "3",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7963951,
+          45.3657642
+        ]
+      },
+      "id": "way/1239912627"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1239912628",
+        "abandoned:railway": "rail",
+        "bicycle": "designated",
+        "centreline": "yes",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "name": "Ottawa River Pathway",
+        "network": "Britannia Winter Trail",
+        "operator": "NCC",
+        "piste:difficulty": "novice",
+        "piste:grooming": "classic",
+        "piste:name": "Lincoln Heights",
+        "piste:type": "nordic",
+        "railway": "abandoned",
+        "segregated": "no",
+        "smoothness": "good",
+        "surface": "asphalt",
+        "width": "3",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7916546,
+          45.3687736
+        ]
+      },
+      "id": "way/1239912628"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1239979142",
+        "abandoned:railway": "rail",
+        "bicycle": "designated",
+        "centreline": "yes",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "name": "Ottawa River Pathway",
+        "network": "Britannia Winter Trail",
+        "operator": "NCC",
+        "piste:difficulty": "novice",
+        "piste:grooming": "classic",
+        "piste:name": "Lincoln Heights",
+        "piste:type": "nordic",
+        "railway": "abandoned",
+        "segregated": "no",
+        "smoothness": "good",
+        "surface": "asphalt",
+        "width": "3",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7923886,
+          45.3683647
+        ]
+      },
+      "id": "way/1239979142"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1267820526",
+        "bicycle": "designated",
+        "flood_prone": "yes",
+        "foot": "designated",
+        "hgv": "no",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "network": "Kichi Sibi",
+        "oneway": "no",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "Selby Plain Loop",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "smoothness": "bad",
+        "surface": "asphalt",
+        "width": "2",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7606667,
+          45.3979412
+        ]
+      },
+      "id": "way/1267820526"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1268244563",
+        "bicycle": "designated",
+        "bicycle:conditional": "no @ (dec-mar)",
+        "centreline": "yes",
+        "fatbike": "yes",
+        "fixme": "SJAM winter path, groomed for skiing, can be used for fat biking",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "name": "Ottawa River Pathway",
+        "network": "Kichi Sibi",
+        "operator": "NCC",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "Kichi Sibi West",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "smoothness": "good",
+        "source": "Bing;survey",
+        "surface": "asphalt",
+        "width": "3",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.755644,
+          45.4043383
+        ]
+      },
+      "id": "way/1268244563"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1268244564",
+        "bicycle": "designated",
+        "flood_prone": "yes",
+        "foot": "designated",
+        "hgv": "no",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "network": "Kichi Sibi",
+        "oneway": "no",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "Selby Plain Loop",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "smoothness": "bad",
+        "surface": "asphalt",
+        "width": "2",
+        "winter_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.759133,
+          45.3994867
+        ]
+      },
+      "id": "way/1268244564"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1271268522",
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "path",
+        "incline": "up",
+        "lit": "no",
+        "name": "Snowberry Trail",
+        "network": "White Butte Trails",
+        "oneway": "yes",
+        "piste:difficulty": "intermediate",
+        "piste:grooming": "classic+skating",
+        "piste:name": "Snowberry Trail",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "ski": "yes",
+        "surface": "grass",
+        "width": "5",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.374579,
+          50.4752714
+        ]
+      },
+      "id": "way/1271268522"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1271268523",
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "path",
+        "incline": "down",
+        "lit": "no",
+        "name": "Snowberry Trail",
+        "network": "White Butte Trails",
+        "oneway": "yes",
+        "piste:difficulty": "intermediate",
+        "piste:grooming": "classic+skating",
+        "piste:name": "Snowberry Trail",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "ski": "yes",
+        "surface": "grass",
+        "width": "5",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.3747227,
+          50.4753864
+        ]
+      },
+      "id": "way/1271268523"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1271268524",
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "path",
+        "incline": "up",
+        "lit": "no",
+        "name": "Snowberry Trail",
+        "network": "White Butte Trails",
+        "oneway": "yes",
+        "piste:difficulty": "intermediate",
+        "piste:grooming": "classic+skating",
+        "piste:name": "Snowberry Trail",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "ski": "yes",
+        "surface": "grass",
+        "width": "5",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.3744815,
+          50.4756862
+        ]
+      },
+      "id": "way/1271268524"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1271268525",
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "path",
+        "incline": "down",
+        "lit": "no",
+        "name": "Snowberry Trail",
+        "network": "White Butte Trails",
+        "oneway": "yes",
+        "piste:difficulty": "intermediate",
+        "piste:grooming": "classic+skating",
+        "piste:name": "Snowberry Trail",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "ski": "yes",
+        "surface": "grass",
+        "width": "5",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.3742947,
+          50.4756899
+        ]
+      },
+      "id": "way/1271268525"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1271667893",
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "path",
+        "incline": "up",
+        "lit": "no",
+        "name": "Cherry Trail",
+        "network": "White Butte Trails",
+        "oneway": "yes",
+        "piste:difficulty": "advanced",
+        "piste:grooming": "classic+skating",
+        "piste:name": "Cherry Trail",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "ski": "yes",
+        "surface": "grass",
+        "width": "5",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.3852373,
+          50.4707876
+        ]
+      },
+      "id": "way/1271667893"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1271667895",
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "path",
+        "incline": "up",
+        "lit": "no",
+        "name": "Cherry Trail",
+        "network": "White Butte Trails",
+        "oneway": "yes",
+        "piste:difficulty": "advanced",
+        "piste:grooming": "classic+skating",
+        "piste:name": "Cherry Trail",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "ski": "yes",
+        "surface": "grass",
+        "width": "5",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.3868411,
+          50.4706156
+        ]
+      },
+      "id": "way/1271667895"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1271667896",
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "path",
+        "incline": "down",
+        "lit": "no",
+        "name": "Cherry Trail",
+        "network": "White Butte Trails",
+        "oneway": "yes",
+        "piste:difficulty": "advanced",
+        "piste:grooming": "classic+skating",
+        "piste:name": "Cherry Trail",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "ski": "yes",
+        "surface": "grass",
+        "width": "5",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.3867229,
+          50.4709081
+        ]
+      },
+      "id": "way/1271667896"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1271667900",
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "path",
+        "incline": "down",
+        "lit": "no",
+        "name": "Cherry Trail",
+        "network": "White Butte Trails",
+        "oneway": "yes",
+        "piste:difficulty": "advanced",
+        "piste:grooming": "classic+skating",
+        "piste:name": "Cherry Trail",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "ski": "yes",
+        "surface": "grass",
+        "width": "5",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.3849044,
+          50.4705106
+        ]
+      },
+      "id": "way/1271667900"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1271667902",
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "path",
+        "incline": "up",
+        "lit": "no",
+        "name": "Cherry Trail",
+        "network": "White Butte Trails",
+        "oneway": "yes",
+        "piste:difficulty": "advanced",
+        "piste:grooming": "classic+skating",
+        "piste:name": "Cherry Trail",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "ski": "yes",
+        "surface": "grass",
+        "width": "5",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.3840482,
+          50.4700367
+        ]
+      },
+      "id": "way/1271667902"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1271667904",
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "path",
+        "incline": "down",
+        "lit": "no",
+        "name": "Cherry Trail",
+        "network": "White Butte Trails",
+        "oneway": "yes",
+        "piste:difficulty": "advanced",
+        "piste:grooming": "classic+skating",
+        "piste:name": "Cherry Trail",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "ski": "yes",
+        "surface": "grass",
+        "width": "5",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.3862793,
+          50.4701742
+        ]
+      },
+      "id": "way/1271667904"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1271667906",
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "path",
+        "incline": "up",
+        "lit": "no",
+        "name": "Cherry Trail",
+        "network": "White Butte Trails",
+        "oneway": "yes",
+        "piste:difficulty": "advanced",
+        "piste:grooming": "classic+skating",
+        "piste:name": "Cherry Trail",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "ski": "yes",
+        "surface": "grass",
+        "width": "5",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.3856653,
+          50.4696284
+        ]
+      },
+      "id": "way/1271667906"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1271667908",
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "path",
+        "incline": "down",
+        "lit": "no",
+        "name": "Cherry Trail",
+        "network": "White Butte Trails",
+        "oneway": "yes",
+        "piste:difficulty": "advanced",
+        "piste:grooming": "classic+skating",
+        "piste:name": "Cherry Trail",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "ski": "yes",
+        "surface": "grass",
+        "width": "5",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.3837757,
+          50.4699328
+        ]
+      },
+      "id": "way/1271667908"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1271667911",
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "path",
+        "incline": "down",
+        "lit": "no",
+        "name": "West Butte Trail",
+        "network": "White Butte Trails",
+        "oneway": "yes",
+        "piste:difficulty": "intermediate",
+        "piste:grooming": "classic+skating",
+        "piste:name": "West Butte Trail",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "ski": "yes",
+        "surface": "grass",
+        "width": "5",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.3863164,
+          50.4713704
+        ]
+      },
+      "id": "way/1271667911"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1271667912",
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "path",
+        "incline": "up",
+        "lit": "no",
+        "name": "West Butte Trail",
+        "network": "White Butte Trails",
+        "oneway": "yes",
+        "piste:difficulty": "intermediate",
+        "piste:grooming": "classic+skating",
+        "piste:name": "West Butte Trail",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "ski": "yes",
+        "surface": "grass",
+        "width": "5",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.386849,
+          50.4713018
+        ]
+      },
+      "id": "way/1271667912"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1283023567",
+        "bicycle": "designated",
+        "bicycle:conditional": "no @ (dec-mar)",
+        "centreline": "yes",
+        "fatbike": "yes",
+        "flood_prone": "yes",
+        "foot": "designated",
+        "highway": "cycleway",
+        "incline": "0%",
+        "lit": "no",
+        "name": "Ottawa River Pathway",
+        "network": "Kichi Sibi",
+        "operator": "NCC",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "Kichi Sibi East",
+        "piste:type": "nordic",
+        "segregated": "no",
+        "smoothness": "good",
+        "surface": "asphalt",
+        "width": "3",
+        "winter_service": "no",
+        "winter_service:quality": "good",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7208896,
+          45.41266
+        ]
+      },
+      "id": "way/1283023567"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1292963059",
+        "highway": "footway",
+        "incline": "down",
+        "oneway": "no",
+        "piste:type": "nordic",
+        "smoothness": "bad",
+        "surface": "grass",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.0442525,
+          53.1900876
+        ]
+      },
+      "id": "way/1292963059"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1297366639",
+        "bicycle": "no",
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "down",
+        "name": "La Corniche",
+        "piste:grooming": "backcountry",
+        "piste:type": "hike",
+        "source": "GPS",
+        "step_count": "6",
+        "tactile_paving": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.5032546,
+          46.3420601
+        ]
+      },
+      "id": "way/1297366639"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1309213244",
+        "bicycle": "designated",
+        "dog": "leashed",
+        "foot": "designated",
+        "highway": "steps",
+        "incline": "down",
+        "name": "Public Lake Access Trail",
+        "piste:difficulty": "advanced",
+        "piste:grooming": "backcountry",
+        "piste:type": "nordic;hike",
+        "segregated": "no",
+        "ski": "yes",
+        "snowmobile": "no",
+        "surface": "wood",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.2498205,
+          49.7673771
+        ]
+      },
+      "id": "way/1309213244"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1309213245",
+        "bicycle": "designated",
+        "dog": "leashed",
+        "foot": "designated",
+        "highway": "path",
+        "incline": "down",
+        "name": "Public Lake Access Trail",
+        "piste:difficulty": "advanced",
+        "piste:grooming": "backcountry",
+        "piste:type": "nordic;hike",
+        "segregated": "no",
+        "ski": "yes",
+        "snowmobile": "no",
+        "surface": "ground",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.2498045,
+          49.7673038
+        ]
+      },
+      "id": "way/1309213245"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1309213246",
+        "bicycle": "designated",
+        "dog": "leashed",
+        "foot": "designated",
+        "highway": "steps",
+        "incline": "down",
+        "name": "Public Lake Access Trail",
+        "piste:difficulty": "advanced",
+        "piste:grooming": "backcountry",
+        "piste:type": "nordic;hike",
+        "segregated": "no",
+        "ski": "yes",
+        "snowmobile": "no",
+        "surface": "wood",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.2497809,
+          49.7672538
+        ]
+      },
+      "id": "way/1309213246"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1309213247",
+        "bicycle": "designated",
+        "dog": "leashed",
+        "foot": "designated",
+        "highway": "path",
+        "incline": "down",
+        "name": "Public Lake Access Trail",
+        "piste:difficulty": "advanced",
+        "piste:grooming": "backcountry",
+        "piste:type": "nordic;hike",
+        "segregated": "no",
+        "ski": "yes",
+        "snowmobile": "no",
+        "surface": "ground",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.2497254,
+          49.767133
+        ]
+      },
+      "id": "way/1309213247"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1309213253",
+        "bicycle": "designated",
+        "dog": "leashed",
+        "foot": "designated",
+        "highway": "path",
+        "incline": "down",
+        "name": "Public Lake Access Trail",
+        "piste:difficulty": "advanced",
+        "piste:grooming": "backcountry",
+        "piste:type": "nordic;hike",
+        "segregated": "no",
+        "ski": "yes",
+        "snowmobile": "no",
+        "surface": "ground",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.2498253,
+          49.7677322
+        ]
+      },
+      "id": "way/1309213253"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1451341436",
+        "bicycle": "dismount",
+        "foot": "designated",
+        "highway": "path",
+        "incline": "0%",
+        "motor_vehicle": "no",
+        "name": "Lièvre",
+        "piste:grooming": "backcountry",
+        "piste:type": "snowshoe",
+        "surface": "grass",
+        "width": "3",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9347448,
+          45.471352
+        ]
+      },
+      "id": "way/1451341436"
+    }
+  ]
+}
